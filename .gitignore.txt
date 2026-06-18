@@ -1,0 +1,14 @@
+# Visual Studio
+bin/
+obj/
+.vs/
+*.suo
+*.user
+*.log
+
+# Результаты тестов (не храним личные данные)
+results.txt
+
+# Windows
+Thumbs.db
+Desktop.ini
